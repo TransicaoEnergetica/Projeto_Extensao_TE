@@ -1,0 +1,12 @@
+---
+title: "Fossil Fuel, Nuclear and Renewable Energy Sources, 1992–2024: A Comparison of Longitudinal Clustering Approaches Across 40 Countries"
+author:
+  - Ricardo M. S. Accioly
+  - Fernanda da Serra Costa
+date: 2026/09/30
+categories: 
+  - Transição Energética
+  - Clusters Longitudinais
+---
+
+[![Transição Energética](images/artigo7.png)](https://www.e-publicacoes.uerj.br/cadest/article/view/101844)
