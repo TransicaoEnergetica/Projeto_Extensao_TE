@@ -1,0 +1,15 @@
+---
+title: "ANÁLISE MULTIVARIADA DO RISCO DE CHEIAS: UM ESTUDO
+COMPARATIVO UTILIZANDO CÓPULAS C-VINE COM DIFERENTES
+DISTRIBUIÇÕES MARGINAIS NO RESERVATÓRIO DE FURNAS"
+author:
+   - Fernanda da Serra Costa
+    - Ricardo M. S. Accioly
+date: 2026/10/27
+categories: 
+  - C-Vine
+  - Distribuição Multivariada
+  - Eventos de Cheia
+---
+
+![C-Vine](images/artigo8.png)
